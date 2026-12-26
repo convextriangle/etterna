@@ -43,6 +43,7 @@ set(RAPIDJSON_BUILD_EXAMPLES OFF)
 add_subdirectory(rapidjson)
 add_subdirectory(stb)
 add_subdirectory(miniz)
+add_subdirectory(cgltf)
 
 string(TOLOWER "${CMAKE_SYSTEM_PROCESSOR}" _proc)
 if(_proc MATCHES "^(arm64|aarch64)$")
@@ -98,7 +99,7 @@ list(APPEND EXT_TARGETS
     muFFT
     zlib libmad pcre
     ogg vorbis glfw
-    fmt)
+    fmt cgltf)
 
 list(APPEND LUA_TARGETS luajit libluajit minilua buildvm)
 
